@@ -21,6 +21,7 @@ It covers the first minutes of an incident. It does not look inside production, 
 |---|---|
 | The product | [diastella.com](https://diastella.com) |
 | For coding agents | [diastella.com/agents](https://diastella.com/agents) |
+| In Slack (in testing) | [diastella.com/slack](https://diastella.com/slack) |
 | What it measures, with every limit | [diastella.com/agents#evidence](https://diastella.com/agents#evidence) |
 | The benchmarks, to run yourself | [Diastella-AI/benchmarks](https://github.com/Diastella-AI/benchmarks) |
 | Reviews from people who tried it | [diastella.com/review](https://diastella.com/review) |
