@@ -22,12 +22,13 @@ It covers the first minutes of an incident. It does not look inside production, 
 | The product | [diastella.com](https://diastella.com) |
 | For coding agents | [diastella.com/agents](https://diastella.com/agents) |
 | What it measures, with every limit | [diastella.com/agents#evidence](https://diastella.com/agents#evidence) |
+| The benchmarks, to run yourself | [Diastella-AI/benchmarks](https://github.com/Diastella-AI/benchmarks) |
 | Reviews from people who tried it | [diastella.com/review](https://diastella.com/review) |
 
 ## Where it stands
 
 A free preview with a small group of testers. Nothing is for sale. The hosted service is not open source; the code
-behind the published measurements is being made public so that the numbers can be checked.
+behind the published measurements is public, so that the numbers can be checked.
 
 Built on [FalkorDB](https://www.falkordb.com) for the graph and [Qdrant](https://qdrant.tech) for the search.
 
