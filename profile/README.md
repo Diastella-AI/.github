@@ -2,35 +2,40 @@
 
 # Diastella
 
-**When an alert fires, Diastella has already investigated it.**
+**Is your failure a known bug in a library you depend on?**
 
-Diastella keeps a failure memory for software projects. It reads a repository's public history and links every past
-bug report to the change that fixed it, the files that change touched and who wrote it. That linked record is asked in
-two ways:
+Diastella keeps a linked record of what has broken in open-source software: bug reports, the merged changes that
+closed them and the releases that carried them, built from public history on GitHub. Paste an error and the libraries
+your project uses. It shows the reports that resemble the failure, the change that closed each one, and whether the
+version you run is older than the first release after that change. No language model writes the answer, and every
+result opens on GitHub.
 
-- **With AI.** When something breaks, three AI agents read the record and write the investigation: what is affected,
-  what changed, whether it happened before and who fixed it. Every claim cites the record it came from.
-- **Without AI.** A search for bugs already known in the libraries a project depends on, and an address that coding
-  agents such as Claude Code, Cursor and Codex can query directly. No language model is called.
+The same record can be asked in two more ways:
 
-It covers the first minutes of an incident. It does not look inside production, and it does not fix or deploy anything.
+- **By AI coding agents**, through six read-only tools and a plugin for Claude Code that checks a commit against past
+  fixes.
+- **With AI**, for a signed-in account: three agents read the record and write up an alert or a new bug report, and
+  every claim cites the record it came from.
+
+It reads public history. It does not look inside production, and it does not fix or deploy anything.
 
 ## Where to look
 
 | | |
 |---|---|
-| The product | [diastella.com](https://diastella.com) |
+| Try it on a failure of your own | [diastella.com/known-bug](https://diastella.com/known-bug) |
+| How it is built, what was measured, what is not proven | [diastella.com/blog/how-diastella-is-built](https://diastella.com/blog/how-diastella-is-built) |
 | For coding agents | [diastella.com/agents](https://diastella.com/agents) |
-| In Slack (in testing) | [diastella.com/slack](https://diastella.com/slack) |
-| What it measures, with every limit | [diastella.com/agents#evidence](https://diastella.com/agents#evidence) |
+| A first look at an issue | [diastella.com/first-look](https://diastella.com/first-look) |
 | The benchmarks, to run yourself | [Diastella-AI/benchmarks](https://github.com/Diastella-AI/benchmarks) |
-| Reviews from people who tried it | [diastella.com/review](https://diastella.com/review) |
+| The plugin for Claude Code | [Diastella-AI/claude-plugin](https://github.com/Diastella-AI/claude-plugin) |
 
 ## Where it stands
 
-A free preview with a small group of testers. Nothing is for sale. The hosted service is not open source; the code
-behind the published measurements is public, so that the numbers can be checked.
+A free preview. Nobody outside the company uses it yet, and nothing is for sale. The hosted service is not open
+source; the code behind the published measurements is public, so that the numbers can be checked.
 
-Built on [FalkorDB](https://www.falkordb.com) for the graph and [Qdrant](https://qdrant.tech) for the search.
+Built on [Qdrant](https://qdrant.tech) for the search and [FalkorDB](https://www.falkordb.com) for the graph, with the help
+of an AI coding assistant.
 
 hello@diastella.com
