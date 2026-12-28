@@ -38,4 +38,6 @@ source; the code behind the published measurements is public, so that the number
 Built on [Qdrant](https://qdrant.tech) for the search and [FalkorDB](https://www.falkordb.com) for the graph, with the help
 of an AI coding assistant.
 
+Diastella is built by Yash, its founder.
+
 hello@diastella.com
